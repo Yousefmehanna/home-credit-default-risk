@@ -1,0 +1,16 @@
+# data and generated files (competition data must not be redistributed)
+data/*
+!data/README.md
+!data/.gitkeep
+output/
+*.npy
+*.csv
+
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+catboost_info/
